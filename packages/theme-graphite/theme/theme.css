@@ -105,6 +105,22 @@
   --ws-file-background: var(--card);
   --ws-file-selected: var(--secondary);
   --ws-file-accent: var(--brand);
+
+  /* Compact monochrome controls, square tabs and hard-edged drop outlines. */
+  --desktop-menu-hover: var(--brand-800);
+  --desktop-control-radius: 0px;
+  --desktop-zone-header: 32px;
+  --desktop-tab-radius: 0px;
+  --desktop-tab-active-background: var(--foreground);
+  --desktop-tab-active-foreground: var(--background);
+  --desktop-tab-indicator: transparent;
+  --desktop-drop-border: var(--foreground);
+  --desktop-drop-style: dashed;
+  --desktop-drop-radius: 0px;
+  --desktop-drop-background: color-mix(in oklch, var(--foreground) 8%, transparent);
+  --desktop-window-radius: 0px;
+  --desktop-window-focus: var(--foreground);
+  --desktop-popup-radius: 0px;
 }
 
 .dark {

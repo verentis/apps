@@ -105,6 +105,23 @@
   --ws-file-background: var(--card);
   --ws-file-selected: var(--secondary);
   --ws-file-accent: var(--brand);
+
+  /* Violet menu with raised, pill-shaped tabs. */
+  --desktop-menubar: 40px;
+  --desktop-menu-background: var(--brand-900);
+  --desktop-menu-hover: var(--brand-800);
+  --desktop-menu-shadow: var(--shadow-md);
+  --desktop-zone-header: 40px;
+  --desktop-tab-inset: 4px;
+  --desktop-tab-radius: 999px;
+  --desktop-tab-border: transparent;
+  --desktop-tab-active-background: var(--primary);
+  --desktop-tab-active-foreground: var(--primary-foreground);
+  --desktop-tab-active-shadow: var(--shadow);
+  --desktop-tab-indicator: transparent;
+  --desktop-tab-drag-opacity: 0.35;
+  --desktop-drop-background: color-mix(in oklch, var(--primary) 20%, transparent);
+  --desktop-popup-shadow: var(--shadow-lg);
 }
 
 .dark {

@@ -105,6 +105,21 @@
   --ws-file-background: var(--card);
   --ws-file-selected: var(--secondary);
   --ws-file-accent: var(--brand);
+
+  /* Deep blue menu with a raised tab that joins the document surface. */
+  --desktop-menubar: 40px;
+  --desktop-menu-background: var(--brand-800);
+  --desktop-menu-hover: var(--brand-700);
+  --desktop-menu-shadow: var(--shadow);
+  --desktop-zone-header: 38px;
+  --desktop-strip-background: var(--accent);
+  --desktop-tab-radius: var(--radius) var(--radius) 0 0;
+  --desktop-tab-border: transparent;
+  --desktop-tab-hover: var(--secondary);
+  --desktop-tab-hover-foreground: var(--secondary-foreground);
+  --desktop-tab-active-shadow: var(--shadow-sm);
+  --desktop-drop-background: color-mix(in oklch, var(--primary) 18%, transparent);
+  --desktop-window-shadow: var(--shadow);
 }
 
 .dark {

@@ -3,6 +3,9 @@
 Calm green palette with a dark pine sidebar. One of the Verentis off-the-shelf workspace themes: a complete colour palette for light and dark
 mode (primary, surfaces, sidebar, charts, shadows and corner radius).
 
+The desktop pairs a pine menu bar with a soft green tint on the selected tab. A dashed
+outline shows where a dragged tab will split the window.
+
 ## What it installs
 
 `/.theme/theme.css`, `/.theme/hero` and `/.theme/hero.dark`. The dashboard supergraphic uses green stripes
