@@ -3,6 +3,9 @@
 Neutral grayscale palette for a quiet, content-first workspace. One of the Verentis off-the-shelf workspace themes: a complete colour palette for light and dark
 mode (primary, surfaces, sidebar, charts, shadows and corner radius).
 
+The desktop uses compact square tabs. The selected tab reverses the text and background
+colours. A dashed outline marks the drop target.
+
 ## What it installs
 
 `/.theme/theme.css`, `/.theme/hero` and `/.theme/hero.dark`. The dashboard supergraphic uses graphite stripes

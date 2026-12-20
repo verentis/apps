@@ -3,6 +3,8 @@
 Fresh teal palette with a deep lagoon sidebar. One of the Verentis off-the-shelf workspace themes: a complete colour palette for light and dark
 mode (primary, surfaces, sidebar, charts, shadows and corner radius).
 
+The desktop menu bar follows the card colour. A teal underline marks the selected tab.
+
 ## What it installs
 
 `/.theme/theme.css`, `/.theme/hero` and `/.theme/hero.dark`. The dashboard supergraphic uses teal stripes

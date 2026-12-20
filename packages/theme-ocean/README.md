@@ -3,6 +3,8 @@
 Cool blue palette with a deep navy sidebar. One of the Verentis off-the-shelf workspace themes: a complete colour palette for light and dark
 mode (primary, surfaces, sidebar, charts, shadows and corner radius).
 
+The desktop pairs a deep blue menu bar with raised tabs that have rounded top corners.
+
 ## What it installs
 
 `/.theme/theme.css`, `/.theme/hero` and `/.theme/hero.dark`. The dashboard supergraphic uses blue stripes

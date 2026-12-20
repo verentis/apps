@@ -105,6 +105,17 @@
   --ws-file-background: var(--card);
   --ws-file-selected: var(--secondary);
   --ws-file-accent: var(--brand);
+
+  /* Pine menu with a flat strip and a softly tinted selected tab. */
+  --desktop-menu-hover: var(--brand-900);
+  --desktop-menu-shadow: inset 0 -2px var(--brand-600);
+  --desktop-tab-radius: 0px;
+  --desktop-tab-border: transparent;
+  --desktop-tab-active-background: color-mix(in oklab, var(--primary) 16%, var(--card));
+  --desktop-tab-active-shadow: none;
+  --desktop-drop-style: dashed;
+  --desktop-drop-background: color-mix(in oklch, var(--primary) 12%, transparent);
+  --desktop-window-shadow: none;
 }
 
 .dark {
